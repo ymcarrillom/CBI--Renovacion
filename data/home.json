@@ -1,0 +1,73 @@
+{
+  "hero": {
+    "title": "Somos Iglesia, Somos Familia",
+    "subtitle": "Un lugar de conexión con el cielo — donde vidas son transformadas por el amor de Dios.",
+    "cta": "Conócenos",
+    "ctaLink": "conocenos.html",
+    "slider": [
+      "images/hero-bg.jpg",
+      "images/welcome.jpg",
+      "images/radio-default.jpg"
+    ]
+  },
+  "welcome": {
+    "title": "Bienvenidos a Conexión con el Cielo",
+    "body": "Somos una comunidad de creyentes comprometidos con vivir el evangelio, crecer juntos y alcanzar a nuestra ciudad con el amor de Cristo. Aquí encontrarás un hogar espiritual lleno de gracia, verdad y propósito.",
+    "image": "images/welcome.jpg"
+  },
+  "godPlan": {
+    "title": "El Plan de Dios para Tu Vida",
+    "subtitle": "Dios tiene un propósito único y poderoso para ti. Descúbrelo en tres pasos transformadores.",
+    "bgImage": "images/hero-bg.jpg",
+    "cards": [
+      { "title": "Regeneración", "description": "Un nuevo nacimiento que transforma el corazón y te da una nueva identidad en Cristo.", "color": "#6C3EB5", "icon": "🌱" },
+      { "title": "Restauración", "description": "Dios sana lo roto, restaura relaciones y devuelve todo lo que el enemigo robó.", "color": "#C9A84C", "icon": "🔥" },
+      { "title": "Redirección", "description": "Un nuevo rumbo lleno de propósito, guiado por el Espíritu Santo hacia tu destino.", "color": "#2E86AB", "icon": "🧭" }
+    ]
+  },
+  "participation": {
+    "title": "Participa con Nosotros",
+    "subtitle": "Hay un lugar para ti en esta familia. Elige cómo quieres conectar.",
+    "bgImage": "images/welcome.jpg",
+    "cards": [
+      { "icon": "❤️", "title": "Donaciones",         "description": "Apoya la visión y el ministerio. Cada semilla siembra vidas transformadas.", "link": "conocenos.html#donaciones", "color": "#E74C3C" },
+      { "icon": "📖", "title": "Formación Cristiana","description": "Crece en tu fe a través de nuestros cursos, talleres y escuelas bíblicas.",  "link": "conocenos.html#formacion",  "color": "#6C3EB5" },
+      { "icon": "🌍", "title": "Alcanza",            "description": "Sé parte del movimiento misionero. Lleva el evangelio a los más necesitados.", "link": "conocenos.html#alcanza",    "color": "#27AE60" },
+      { "icon": "✝️", "title": "C3",                 "description": "Comunidad, Crecimiento, Compromiso. El grupo donde encontrarás tu familia espiritual.", "link": "conocenos.html#c3", "color": "#C9A84C" }
+    ]
+  },
+  "prayer": {
+    "title": "Peticiones de Oración",
+    "subtitle": "Queremos creer contigo. Comparte tu necesidad y nuestro equipo intercederá por ti.",
+    "bgImage": "images/hero-bg.jpg",
+    "placeholder_name": "Tu nombre",
+    "placeholder_email": "Tu correo electrónico",
+    "placeholder_request": "Escribe tu petición de oración...",
+    "button": "Enviar Petición"
+  },
+  "featuredMessage": {
+    "title": "Mensaje Destacado",
+    "subtitle": "Escucha la Palabra que Dios tiene para ti hoy",
+    "rss": "https://anchor.fm/s/e23dbaac/podcast/rss"
+  },
+  "footer": {
+    "logo": "Conexión con el Cielo",
+    "tagline": "Un lugar de conexión con el cielo",
+    "address": "Tu ciudad, País",
+    "phone": "+1 (000) 000-0000",
+    "email": "contacto@conexionconelcielo.com",
+    "social": [
+      { "name": "Facebook",  "url": "#", "icon": "fb" },
+      { "name": "Instagram", "url": "#", "icon": "ig" },
+      { "name": "YouTube",   "url": "#", "icon": "yt" },
+      { "name": "Spotify",   "url": "#", "icon": "sp" }
+    ],
+    "links": [
+      { "label": "Inicio",    "href": "index.html" },
+      { "label": "Mensajes",  "href": "mensajes.html" },
+      { "label": "Radio",     "href": "radio.html" },
+      { "label": "Conócenos", "href": "conocenos.html" }
+    ],
+    "copyright": "© 2025 Conexión con el Cielo. Todos los derechos reservados."
+  }
+}

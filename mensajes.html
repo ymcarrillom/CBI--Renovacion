@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Biblioteca de mensajes de Conexión con el Cielo — Escucha y crece con cada palabra de Dios.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <title>Mensajes — Conexión con el Cielo</title>
+</head>
+<body data-page="mensajes">
+
+  <div class="page-loader" id="pageLoader">
+    <div class="page-loader__logo"><img src="images/header-conexion.png" alt="Conexión con el Cielo"></div>
+    <div class="page-loader__bar"><div class="page-loader__progress"></div></div>
+  </div>
+
+  <div id="header-placeholder"></div>
+
+  <main>
+
+    <!-- ══════════════════════════════
+         HERO DE BIBLIOTECA
+    ══════════════════════════════ -->
+    <section class="library-hero">
+      <div class="library-hero__bg" id="libraryHeroBg"></div>
+      <div class="library-hero__overlay"></div>
+      <div class="container library-hero__content">
+        <span class="section__tag">Palabra de vida</span>
+        <h1 class="library-hero__title">
+          Biblioteca de <span>Mensajes</span>
+        </h1>
+        <p class="library-hero__subtitle">Escucha y crece con cada mensaje del Pastor</p>
+
+        <!-- Stats dinámicos -->
+        <div class="library-hero__stats" id="libraryStats" style="display:none">
+          <div class="lib-stat">
+            <span class="lib-stat__num" id="statEpisodes">0</span>
+            <span class="lib-stat__label">episodios</span>
+          </div>
+          <div class="lib-stat__divider"></div>
+          <div class="lib-stat">
+            <span class="lib-stat__num" id="statHours">0</span>
+            <span class="lib-stat__label">horas de contenido</span>
+          </div>
+          <div class="lib-stat__divider"></div>
+          <div class="lib-stat">
+            <span class="lib-stat__num" id="statYear">—</span>
+            <span class="lib-stat__label">desde</span>
+          </div>
+        </div>
+
+        <!-- Search -->
+        <div class="search-bar" role="search">
+          <span class="search-bar__icon" aria-hidden="true">🔍</span>
+          <input
+            type="search"
+            class="search-bar__input"
+            id="searchInput"
+            placeholder="Buscar mensajes, temas..."
+            aria-label="Buscar mensajes"
+            autocomplete="off"
+          >
+          <button class="search-bar__clear" id="searchClear" aria-label="Limpiar" style="display:none">✕</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════
+         EPISODIO DESTACADO
+    ══════════════════════════════ -->
+    <section class="featured-ep" id="featuredEp" style="display:none">
+      <div class="container">
+        <div class="featured-ep__inner" id="featuredEpInner">
+          <!-- Renderizado por JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════
+         FILTROS STICKY
+    ══════════════════════════════ -->
+    <div class="filters" role="region" aria-label="Filtros">
+      <div class="container">
+        <div class="filters__inner">
+
+          <!-- Pills de año -->
+          <div class="category-carousel__track" id="categoryTrack" role="list">
+            <button class="category-pill is-active" data-year="todos">Todos</button>
+          </div>
+
+          <!-- Separador -->
+          <span class="filters__sep"></span>
+
+          <!-- Sort + View -->
+          <div class="filters__actions">
+            <button class="sort-btn" id="sortBtn" title="Ordenar">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16">
+                <path d="M3 6h18M6 12h12M10 18h4"/>
+              </svg>
+              <span id="sortLabel">Recientes</span>
+            </button>
+
+            <div class="view-toggle">
+              <button class="view-btn is-active" id="viewGrid" aria-label="Vista grid">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16">
+                  <rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/>
+                  <rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/>
+                </svg>
+              </button>
+              <button class="view-btn" id="viewList" aria-label="Vista lista">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16">
+                  <rect x="3" y="4" width="18" height="3" rx="1"/><rect x="3" y="10.5" width="18" height="3" rx="1"/>
+                  <rect x="3" y="17" width="18" height="3" rx="1"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- ══════════════════════════════
+         GRID DE MENSAJES
+    ══════════════════════════════ -->
+    <section class="messages-section">
+      <div class="container">
+        <div class="messages-section__header">
+          <h2 class="messages-section__title">Todos los Mensajes</h2>
+          <span class="messages-count" id="messagesCount" aria-live="polite">Cargando...</span>
+        </div>
+
+        <div class="messages-grid" id="messagesGrid" role="list">
+          <!-- Skeletons iniciales -->
+          <div class="msg-skeleton"></div>
+          <div class="msg-skeleton"></div>
+          <div class="msg-skeleton"></div>
+          <div class="msg-skeleton"></div>
+          <div class="msg-skeleton"></div>
+          <div class="msg-skeleton"></div>
+        </div>
+
+        <!-- Load More -->
+        <div class="load-more-wrap" id="loadMoreWrap" style="display:none">
+          <button class="load-more-btn" id="loadMoreBtn">
+            <span id="loadMoreText">Ver más episodios</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18">
+              <path d="M12 5v14M5 12l7 7 7-7"/>
+            </svg>
+          </button>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-placeholder"></div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+{
+  "station": {
+    "name": "Radio Conexión con el Cielo",
+    "slogan": "Fe · Esperanza · Transformación",
+    "logo": "assets/icons/favicon.svg",
+    "art": "images/radio-default.jpg"
+  },
+  "bgImage": "images/radio-default.jpg",
+  "stream": {
+    "url": "https://stream.ilatina.co:8030/estream_128",
+    "hls": "https://stream.ilatina.co/hls/conexionconelcielo/live.m3u8",
+    "type": "audio/aac"
+  },
+  "nowplaying_api": "https://stream.ilatina.co/api/nowplaying/conexionconelcielo",
+  "rss_fallback": "https://anchor.fm/s/e23dbaac/podcast/rss",
+  "social": {
+    "whatsapp": "https://wa.me/50000000000",
+    "facebook": "https://facebook.com/conexionconelcielo",
+    "instagram": "https://instagram.com/conexionconelcielo"
+  }
+}

@@ -1,0 +1,184 @@
+/* ============================================================
+   CONEXIÓN CON EL CIELO — responsive.css
+   Breakpoints: sm=480 | md=768 | lg=1024 | xl=1280
+   ============================================================ */
+
+/* ── LARGE DESKTOP (1280px+) ─────────────────────────── */
+@media (max-width: 1280px) {
+  :root { --section-pad: 4rem; }
+  .footer__main { grid-template-columns: 1.5fr 1fr 1fr 1.5fr; }
+}
+
+/* ── DESKTOP → TABLET (1024px) ───────────────────────── */
+@media (max-width: 1024px) {
+  :root { --section-pad: 3.5rem; }
+
+  /* Nav */
+  .nav__toggle { display: flex; }
+
+  .nav__menu {
+    position: fixed;
+    top: var(--nav-height);
+    left: 0; right: 0;
+    background: rgba(13,13,26,0.98);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    flex-direction: column;
+    align-items: center;
+    gap: 0;
+    padding: var(--space-6) var(--space-5) var(--space-8);
+    border-bottom: 1px solid var(--color-border);
+    transform: translateY(-100%);
+    opacity: 0;
+    pointer-events: none;
+    transition: transform var(--transition-base), opacity var(--transition-base);
+  }
+
+  .nav__menu.is-open {
+    transform: translateY(0);
+    opacity: 1;
+    pointer-events: all;
+  }
+
+  .nav__item { width: 100%; text-align: center; }
+
+  .nav__link {
+    display: block;
+    padding: var(--space-4);
+    font-size: var(--text-base);
+    border-radius: var(--radius-md);
+  }
+
+  .nav__link::after { display: none; }
+
+  .nav__item--cta { margin-top: var(--space-3); }
+
+  /* Sections */
+  .welcome__inner { grid-template-columns: 1fr; gap: var(--space-10); }
+  .welcome__image-wrap { order: -1; }
+
+  .god-plan__grid { grid-template-columns: repeat(2, 1fr); }
+  .plan-card:last-child { grid-column: span 2; max-width: 400px; margin-inline: auto; }
+
+  .participation__grid { grid-template-columns: 1fr; }
+
+  .prayer__inner { grid-template-columns: 1fr; gap: var(--space-10); }
+  .prayer__decoration { display: none; }
+
+  .featured-message__inner { grid-template-columns: 1fr; gap: var(--space-10); }
+
+  /* Footer */
+  .footer__main { grid-template-columns: 1fr 1fr; gap: var(--space-8); }
+
+  /* Radio schedule */
+  .schedule__grid { grid-template-columns: repeat(4, 1fr); gap: var(--space-3); }
+
+  /* About */
+  .values__grid { grid-template-columns: repeat(2, 1fr); }
+  .values__grid .value-card:last-child { grid-column: span 2; max-width: 400px; margin-inline: auto; }
+}
+
+/* ── TABLET (768px) ───────────────────────────────────── */
+@media (max-width: 768px) {
+  :root {
+    --section-pad: 3rem;
+    --nav-height: 60px;
+  }
+
+  .container { padding-inline: var(--space-4); }
+
+  /* Hero */
+  .hero__actions { flex-direction: column; align-items: flex-start; }
+  .hero__bg { background-attachment: scroll; }
+
+  /* Welcome */
+  .welcome__stats { gap: var(--space-5); }
+
+  /* God Plan */
+  .god-plan__grid { grid-template-columns: 1fr; }
+  .plan-card:last-child { grid-column: unset; max-width: unset; margin-inline: unset; }
+
+  /* Participation */
+  .participation__grid { grid-template-columns: 1fr; }
+  .part-card { flex-direction: column; text-align: center; }
+  .part-card__icon { margin-inline: auto; }
+
+  /* Prayer */
+  .form__row { grid-template-columns: 1fr; }
+
+  /* Footer */
+  .footer__main { grid-template-columns: 1fr; gap: var(--space-8); }
+  .footer__form { flex-direction: column; }
+
+  /* Radio */
+  .schedule__grid { grid-template-columns: repeat(3, 1fr); }
+  .radio-cat-grid { grid-template-columns: 1fr; }
+
+  /* About */
+  .mv-grid { grid-template-columns: 1fr; }
+  .values__grid { grid-template-columns: 1fr; }
+  .values__grid .value-card:last-child { grid-column: unset; max-width: unset; margin-inline: unset; }
+
+  /* Library */
+  .filters__inner { flex-wrap: nowrap; }
+  .messages-section__header { flex-direction: column; align-items: flex-start; gap: var(--space-2); }
+}
+
+/* ── MOBILE (480px) ───────────────────────────────────── */
+@media (max-width: 480px) {
+  :root {
+    --section-pad: 2.5rem;
+  }
+
+  /* Typography */
+  .section__title { font-size: var(--text-2xl); }
+  .hero__title { font-size: var(--text-3xl); }
+
+  /* Radio */
+  .schedule__grid { grid-template-columns: repeat(2, 1fr); }
+
+  /* Messages */
+  .messages-row { grid-template-columns: 1fr; }
+  .messages-grid { grid-template-columns: 1fr; }
+
+  /* Player modal */
+  .player-modal { padding: var(--space-3); align-items: flex-end; }
+  .player-modal__content {
+    border-radius: var(--radius-xl) var(--radius-xl) 0 0;
+    max-width: unset;
+  }
+
+  /* Toast */
+  .toast { left: var(--space-4); right: var(--space-4); bottom: var(--space-4); max-width: unset; }
+
+  /* Footer */
+  .footer__social { flex-wrap: wrap; }
+}
+
+/* ── EXTRA SMALL (360px) ──────────────────────────────── */
+@media (max-width: 360px) {
+  :root { --section-pad: 2rem; }
+
+  .btn { padding: 0.6rem 1.25rem; font-size: var(--text-sm); }
+  .hero__actions .btn { width: 100%; justify-content: center; }
+
+  .schedule__grid { grid-template-columns: 1fr; }
+}
+
+/* ── ACCESSIBILITY ────────────────────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .reveal { opacity: 1; transform: none; }
+}
+
+/* ── PRINT ────────────────────────────────────────────── */
+@media print {
+  .header, .footer, .player-modal, .page-loader, .toast { display: none !important; }
+  body { background: white; color: black; }
+  a { color: black; text-decoration: underline; }
+}

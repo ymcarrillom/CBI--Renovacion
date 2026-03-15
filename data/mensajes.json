@@ -1,0 +1,96 @@
+{
+  "page": {
+    "title": "Biblioteca de Mensajes",
+    "subtitle": "Escucha y crece con cada palabra de Dios"
+  },
+  "categories": [
+    { "id": "todos", "label": "Todos" },
+    { "id": "fe", "label": "Fe" },
+    { "id": "familia", "label": "Familia" },
+    { "id": "proposito", "label": "Propósito" },
+    { "id": "sanidad", "label": "Sanidad" },
+    { "id": "oracion", "label": "Oración" },
+    { "id": "profecia", "label": "Profecía" }
+  ],
+  "rss": "https://anchor.fm/s/e23dbaac/podcast/rss",
+  "fallback_messages": [
+    {
+      "id": "1",
+      "title": "El Poder de la Fe que Mueve Montañas",
+      "preacher": "Pastor Principal",
+      "date": "2025-03-09",
+      "duration": "45:32",
+      "category": "fe",
+      "year": "2025",
+      "description": "En este mensaje poderoso descubrirás cómo la fe genuina puede transformar tu situación más difícil.",
+      "image": "images/msg-default.jpg",
+      "spotifyId": "",
+      "spotifyUrl": "https://open.spotify.com/embed/show/5JNunCBPEzMnmVBHwLMKFh?utm_source=generator&theme=0"
+    },
+    {
+      "id": "2",
+      "title": "Restauración Familiar: El Diseño Original",
+      "preacher": "Pastor Principal",
+      "date": "2025-03-02",
+      "duration": "38:15",
+      "category": "familia",
+      "year": "2025",
+      "description": "Dios tiene un plan perfecto para tu familia. Aprende cómo restaurar lo que fue dañado.",
+      "image": "images/msg-default.jpg",
+      "spotifyId": "",
+      "spotifyUrl": "https://open.spotify.com/embed/show/5JNunCBPEzMnmVBHwLMKFh?utm_source=generator&theme=0"
+    },
+    {
+      "id": "3",
+      "title": "Descubre Tu Propósito Eterno",
+      "preacher": "Invitado Especial",
+      "date": "2025-02-23",
+      "duration": "52:10",
+      "category": "proposito",
+      "year": "2025",
+      "description": "Fuiste creado con un propósito único. Este mensaje te ayudará a encontrarlo y vivirlo.",
+      "image": "images/msg-default.jpg",
+      "spotifyId": "",
+      "spotifyUrl": "https://open.spotify.com/embed/show/5JNunCBPEzMnmVBHwLMKFh?utm_source=generator&theme=0"
+    },
+    {
+      "id": "4",
+      "title": "Sanidad Integral: Cuerpo, Alma y Espíritu",
+      "preacher": "Pastor Principal",
+      "date": "2025-02-16",
+      "duration": "41:20",
+      "category": "sanidad",
+      "year": "2025",
+      "description": "Jesús pagó el precio por tu sanidad completa. Conoce la provisión que Dios tiene para ti.",
+      "image": "images/msg-default.jpg",
+      "spotifyId": "",
+      "spotifyUrl": "https://open.spotify.com/embed/show/5JNunCBPEzMnmVBHwLMKFh?utm_source=generator&theme=0"
+    },
+    {
+      "id": "5",
+      "title": "La Oración que Cambia Todo",
+      "preacher": "Pastor Principal",
+      "date": "2025-02-09",
+      "duration": "35:45",
+      "category": "oracion",
+      "year": "2025",
+      "description": "La oración eficaz del justo puede mucho. Aprende a orar con autoridad y resultados.",
+      "image": "images/msg-default.jpg",
+      "spotifyId": "",
+      "spotifyUrl": "https://open.spotify.com/embed/show/5JNunCBPEzMnmVBHwLMKFh?utm_source=generator&theme=0"
+    },
+    {
+      "id": "6",
+      "title": "Voz Profética para Esta Generación",
+      "preacher": "Invitado Especial",
+      "date": "2025-02-02",
+      "duration": "48:30",
+      "category": "profecia",
+      "year": "2025",
+      "description": "Dios está hablando en esta hora. No te pierdas lo que el Espíritu dice a las iglesias.",
+      "image": "images/msg-default.jpg",
+      "spotifyId": "",
+      "spotifyUrl": "https://open.spotify.com/embed/show/5JNunCBPEzMnmVBHwLMKFh?utm_source=generator&theme=0"
+    }
+  ]
+}

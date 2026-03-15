@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Radio Conexión con el Cielo — Escucha predicaciones, alabanzas y programación especial las 24 horas.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <title>Radio — Conexión con el Cielo</title>
+</head>
+<body data-page="radio">
+
+  <!-- Loader -->
+  <div class="page-loader" id="pageLoader">
+    <div class="page-loader__logo"><img src="images/header-conexion.png" alt="Conexión con el Cielo"></div>
+    <div class="page-loader__bar"><div class="page-loader__progress"></div></div>
+  </div>
+
+  <div id="header-placeholder"></div>
+
+  <main>
+    <!-- ══════════════════════════════
+         RADIO HERO
+    ══════════════════════════════ -->
+    <section class="radio-hero">
+      <div class="container">
+        <span class="section__tag">En vivo y on demand</span>
+        <h1 class="library-hero__title">
+          Radio <span style="color:var(--color-secondary)">Conexión</span>
+        </h1>
+        <p class="library-hero__subtitle">
+          Predica la Palabra, escucha alabanzas y sintoniza nuestra señal de fe las 24 horas
+        </p>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════
+         REPRODUCTOR PRINCIPAL
+    ══════════════════════════════ -->
+    <section class="radio-player-section">
+      <div class="container">
+        <div class="radio-player__inner">
+          <!-- Renderizado dinámicamente por radio.js -->
+          <div class="radio-player__card reveal"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════
+         PROGRAMACIÓN SEMANAL
+    ══════════════════════════════ -->
+    <section class="schedule section" id="programacion">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__tag">Agenda</span>
+          <h2 class="section__title">
+            Programación <span>Semanal</span>
+          </h2>
+          <p class="section__subtitle">Descubre cuándo sintonizar tus programas favoritos</p>
+        </div>
+
+        <div class="schedule__grid" id="schedule-grid">
+          <!-- Domingo -->
+          <div class="schedule__day reveal">
+            <div class="schedule__day-header">Dom</div>
+            <div class="schedule__programs">
+              <div class="schedule__program">
+                <span class="schedule__time">9:00 AM</span>
+                <span class="schedule__program-name">Culto Dominical</span>
+              </div>
+              <div class="schedule__program">
+                <span class="schedule__time">6:00 PM</span>
+                <span class="schedule__program-name">Alabanza Nocturna</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Lunes -->
+          <div class="schedule__day reveal">
+            <div class="schedule__day-header">Lun</div>
+            <div class="schedule__programs">
+              <div class="schedule__program">
+                <span class="schedule__time">7:00 AM</span>
+                <span class="schedule__program-name">Devoción Matutina</span>
+              </div>
+              <div class="schedule__program">
+                <span class="schedule__time">8:00 PM</span>
+                <span class="schedule__program-name">La Palabra Viva</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Martes -->
+          <div class="schedule__day reveal">
+            <div class="schedule__day-header">Mar</div>
+            <div class="schedule__programs">
+              <div class="schedule__program">
+                <span class="schedule__time">7:00 AM</span>
+                <span class="schedule__program-name">Devoción Matutina</span>
+              </div>
+              <div class="schedule__program">
+                <span class="schedule__time">7:00 PM</span>
+                <span class="schedule__program-name">Tiempo de Oración</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Miércoles -->
+          <div class="schedule__day reveal">
+            <div class="schedule__day-header">Mié</div>
+            <div class="schedule__programs">
+              <div class="schedule__program">
+                <span class="schedule__time">7:00 AM</span>
+                <span class="schedule__program-name">Devoción Matutina</span>
+              </div>
+              <div class="schedule__program">
+                <span class="schedule__time">7:30 PM</span>
+                <span class="schedule__program-name">Estudio Bíblico</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Jueves -->
+          <div class="schedule__day reveal">
+            <div class="schedule__day-header">Jue</div>
+            <div class="schedule__programs">
+              <div class="schedule__program">
+                <span class="schedule__time">7:00 AM</span>
+                <span class="schedule__program-name">Devoción Matutina</span>
+              </div>
+              <div class="schedule__program">
+                <span class="schedule__time">8:00 PM</span>
+                <span class="schedule__program-name">Mensajes Especiales</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Viernes -->
+          <div class="schedule__day reveal">
+            <div class="schedule__day-header">Vie</div>
+            <div class="schedule__programs">
+              <div class="schedule__program">
+                <span class="schedule__time">7:00 AM</span>
+                <span class="schedule__program-name">Devoción Matutina</span>
+              </div>
+              <div class="schedule__program">
+                <span class="schedule__time">7:00 PM</span>
+                <span class="schedule__program-name">Noche de Alabanza</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Sábado -->
+          <div class="schedule__day reveal">
+            <div class="schedule__day-header">Sáb</div>
+            <div class="schedule__programs">
+              <div class="schedule__program">
+                <span class="schedule__time">10:00 AM</span>
+                <span class="schedule__program-name">Escuela Bíblica</span>
+              </div>
+              <div class="schedule__program">
+                <span class="schedule__time">7:00 PM</span>
+                <span class="schedule__program-name">Alcanza Youth</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════
+         CATEGORÍAS DE RADIO
+    ══════════════════════════════ -->
+    <section class="radio-categories section">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__tag">Contenido</span>
+          <h2 class="section__title">
+            Categorías de <span>Programas</span>
+          </h2>
+        </div>
+
+        <div class="radio-cat-grid">
+          <div class="radio-cat-card reveal">
+            <span class="radio-cat-card__icon">📖</span>
+            <h3 class="radio-cat-card__title">Palabra</h3>
+            <p class="radio-cat-card__description">
+              Mensajes bíblicos profundos que transforman vidas. Predicaciones expositivas y temáticas que llevan al crecimiento espiritual.
+            </p>
+          </div>
+          <div class="radio-cat-card reveal">
+            <span class="radio-cat-card__icon">🎵</span>
+            <h3 class="radio-cat-card__title">Alabanzas</h3>
+            <p class="radio-cat-card__description">
+              Lo mejor de la música cristiana contemporánea e instrumental. Adora y entra en la presencia de Dios con cada canción.
+            </p>
+          </div>
+          <div class="radio-cat-card reveal">
+            <span class="radio-cat-card__icon">⭐</span>
+            <h3 class="radio-cat-card__title">Especiales</h3>
+            <p class="radio-cat-card__description">
+              Eventos especiales, conferencias, avivamientos y mensajes de invitados que no querrás perderte.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-placeholder"></div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

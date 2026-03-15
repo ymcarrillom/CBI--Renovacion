@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Conexión con el Cielo — Iglesia cristiana donde vidas son transformadas por el amor de Dios. Somos iglesia, somos familia.">
+  <meta name="keywords" content="iglesia, cristiana, conexion con el cielo, mensajes, predicas, fe, familia">
+  <meta name="author" content="Conexión con el Cielo">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Conexión con el Cielo — Somos Iglesia, Somos Familia">
+  <meta property="og:description" content="Un lugar de conexión con el cielo donde vidas son transformadas.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/og-image.jpg">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <title>Conexión con el Cielo — Somos Iglesia, Somos Familia</title>
+</head>
+<body data-page="home">
+
+  <!-- Page Loader -->
+  <div class="page-loader" id="pageLoader">
+    <div class="page-loader__logo"><img src="images/header-conexion.png" alt="Conexión con el Cielo"></div>
+    <div class="page-loader__bar">
+      <div class="page-loader__progress"></div>
+    </div>
+  </div>
+
+  <!-- Header (inyectado por JS) -->
+  <div id="header-placeholder"></div>
+
+  <main>
+    <!-- ══════════════════════════════
+         HERO
+    ══════════════════════════════ -->
+    <section class="hero" id="inicio">
+      <!-- Cortina cinematográfica -->
+      <div class="hero__curtain" aria-hidden="true">
+        <div class="hero__curtain-left"></div>
+        <div class="hero__curtain-right"></div>
+      </div>
+
+      <!-- Slider con Ken Burns -->
+      <div class="hero__slider" id="heroSlider"></div>
+      <div class="hero__particles"></div>
+
+      <div class="container">
+        <div class="hero__content hero__content--centered">
+          <h1 class="hero__title" id="hero-title">
+            <span class="hero__line hero__line--1"><span class="hero__line-inner">Somos Iglesia,</span></span>
+            <span class="hero__line hero__line--2"><span class="hero__line-inner">Somos Familia,</span></span>
+            <span class="hero__line hero__line--3"><span class="hero__line-inner">Somos</span></span>
+          </h1>
+          <div class="hero__title-logo">
+            <img src="images/header-conexion.png" alt="Conexión con el Cielo" class="hero__brand-img">
+          </div>
+          <p class="hero__subtitle" id="hero-subtitle">
+            Un lugar de conexión con el cielo donde vidas son transformadas
+          </p>
+          <div class="hero__actions">
+            <a href="conocenos.html" class="btn btn--primary btn--lg" id="hero-cta">Conócenos</a>
+            <a href="mensajes.html" class="btn btn--secondary btn--lg">Ver Mensajes</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Dots de navegación -->
+      <div class="hero__dots" id="heroDots" aria-label="Navegación del slider"></div>
+
+      <div class="hero__scroll" aria-hidden="true">
+        <span>Descubre más</span>
+        <div class="hero__scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════
+         BIENVENIDA
+    ══════════════════════════════ -->
+    <section class="welcome section" id="bienvenida">
+      <div class="container">
+        <div class="welcome__inner">
+          <div class="welcome__image-wrap reveal reveal--left">
+            <!-- Imagen cargada dinámicamente -->
+            <div class="welcome__image-placeholder">🕊️</div>
+          </div>
+
+          <div class="reveal reveal--right">
+            <p class="welcome__tag">Bienvenida</p>
+            <h2 class="welcome__title" id="welcome-title">
+              Bienvenidos a Conexión con el Cielo
+            </h2>
+            <p class="welcome__body" id="welcome-body">
+              Somos una comunidad de creyentes comprometidos con vivir el evangelio, crecer juntos y alcanzar a nuestra ciudad con el amor de Cristo.
+            </p>
+            <a href="conocenos.html" class="btn btn--primary">Conoce Nuestra Historia</a>
+
+            <div class="welcome__stats">
+              <div class="stat">
+                <span class="stat__number">+500</span>
+                <span class="stat__label">Familias</span>
+              </div>
+              <div class="stat">
+                <span class="stat__number">+10</span>
+                <span class="stat__label">Años de historia</span>
+              </div>
+              <div class="stat">
+                <span class="stat__number">+200</span>
+                <span class="stat__label">Mensajes</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════
+         PLAN DE DIOS
+    ══════════════════════════════ -->
+    <section class="god-plan section" id="plan-de-dios">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__tag">Tu propósito</span>
+          <h2 class="section__title" id="god-plan-title">
+            El Plan de Dios para <span>Tu Vida</span>
+          </h2>
+          <p class="section__subtitle" id="god-plan-subtitle">
+            Dios tiene un propósito único y poderoso para ti.
+          </p>
+        </div>
+
+        <div class="god-plan__grid" id="god-plan-grid">
+          <!-- Tarjetas renderizadas por JS desde home.json -->
+          <div class="plan-card reveal" style="--card-color:#6C3EB5">
+            <div class="plan-card__icon">🌱</div>
+            <h3 class="plan-card__title">Regeneración</h3>
+            <p class="plan-card__description">Un nuevo nacimiento que transforma el corazón y te da una nueva identidad en Cristo.</p>
+          </div>
+          <div class="plan-card reveal" style="--card-color:#E8A020">
+            <div class="plan-card__icon">🔥</div>
+            <h3 class="plan-card__title">Restauración</h3>
+            <p class="plan-card__description">Dios sana lo roto, restaura relaciones y devuelve todo lo que el enemigo robó.</p>
+          </div>
+          <div class="plan-card reveal" style="--card-color:#2E86AB">
+            <div class="plan-card__icon">🧭</div>
+            <h3 class="plan-card__title">Redirección</h3>
+            <p class="plan-card__description">Un nuevo rumbo lleno de propósito, guiado por el Espíritu Santo hacia tu destino.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════
+         MENSAJES RECIENTES
+    ══════════════════════════════ -->
+    <section class="recent-messages section" id="mensajes-recientes">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__tag">Palabra de vida</span>
+          <h2 class="section__title">
+            Mensajes <span>Recientes</span>
+          </h2>
+          <p class="section__subtitle">Escucha la Palabra fresca de Dios para tu vida.</p>
+        </div>
+
+        <div class="messages-row" id="recent-messages-row">
+          <!-- Tarjetas generadas dinámicamente desde podcast.js -->
+          <div class="msg-card reveal">
+            <div class="msg-card__thumbnail">
+              <div class="msg-card__thumbnail-placeholder">🎙️</div>
+              <div class="msg-card__play-btn"><div class="msg-card__play-icon"></div></div>
+            </div>
+            <div class="msg-card__body">
+              <p class="msg-card__category">Fe</p>
+              <h3 class="msg-card__title">El Poder de la Fe que Mueve Montañas</h3>
+              <div class="msg-card__meta"><span>Pastor Principal</span><span class="msg-card__duration">🕐 45:32</span></div>
+            </div>
+          </div>
+          <div class="msg-card reveal">
+            <div class="msg-card__thumbnail">
+              <div class="msg-card__thumbnail-placeholder">🎙️</div>
+              <div class="msg-card__play-btn"><div class="msg-card__play-icon"></div></div>
+            </div>
+            <div class="msg-card__body">
+              <p class="msg-card__category">Familia</p>
+              <h3 class="msg-card__title">Restauración Familiar: El Diseño Original</h3>
+              <div class="msg-card__meta"><span>Pastor Principal</span><span class="msg-card__duration">🕐 38:15</span></div>
+            </div>
+          </div>
+          <div class="msg-card reveal">
+            <div class="msg-card__thumbnail">
+              <div class="msg-card__thumbnail-placeholder">🎙️</div>
+              <div class="msg-card__play-btn"><div class="msg-card__play-icon"></div></div>
+            </div>
+            <div class="msg-card__body">
+              <p class="msg-card__category">Propósito</p>
+              <h3 class="msg-card__title">Descubre Tu Propósito Eterno</h3>
+              <div class="msg-card__meta"><span>Invitado</span><span class="msg-card__duration">🕐 52:10</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section__cta reveal">
+          <a href="mensajes.html" class="btn btn--primary btn--lg">Ver Todos los Mensajes</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════
+         PARTICIPA
+    ══════════════════════════════ -->
+    <section class="participation section" id="participa">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__tag">Únete a nosotros</span>
+          <h2 class="section__title" id="participation-title">
+            Participa con <span>Nosotros</span>
+          </h2>
+          <p class="section__subtitle" id="participation-subtitle">
+            Hay un lugar para ti en esta familia.
+          </p>
+        </div>
+
+        <div class="participation__grid" id="participation-grid">
+          <div class="part-card reveal">
+            <div class="part-card__icon">❤️</div>
+            <div class="part-card__content">
+              <h3 class="part-card__title">Donaciones</h3>
+              <p class="part-card__description">Apoya la visión y el ministerio. Cada semilla siembra vidas transformadas.</p>
+              <span class="part-card__link">Conoce más →</span>
+            </div>
+          </div>
+          <div class="part-card reveal">
+            <div class="part-card__icon">📖</div>
+            <div class="part-card__content">
+              <h3 class="part-card__title">Formación Cristiana</h3>
+              <p class="part-card__description">Crece en tu fe a través de nuestros cursos, talleres y escuelas bíblicas.</p>
+              <span class="part-card__link">Conoce más →</span>
+            </div>
+          </div>
+          <div class="part-card reveal">
+            <div class="part-card__icon">🌍</div>
+            <div class="part-card__content">
+              <h3 class="part-card__title">Alcanza</h3>
+              <p class="part-card__description">Sé parte del movimiento misionero. Lleva el evangelio a los más necesitados.</p>
+              <span class="part-card__link">Conoce más →</span>
+            </div>
+          </div>
+          <div class="part-card reveal">
+            <div class="part-card__icon">✝️</div>
+            <div class="part-card__content">
+              <h3 class="part-card__title">C3</h3>
+              <p class="part-card__description">Comunidad, Crecimiento, Compromiso. El grupo donde encontrarás tu familia espiritual.</p>
+              <span class="part-card__link">Conoce más →</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════
+         PETICIONES DE ORACIÓN
+    ══════════════════════════════ -->
+    <section class="prayer section" id="oracion">
+      <div class="container">
+        <div class="prayer__inner">
+          <div class="prayer__decoration" aria-hidden="true">🙏</div>
+
+          <div class="reveal">
+            <p class="prayer__tag">Intercesión</p>
+            <h2 class="prayer__title" id="prayer-title">Peticiones de Oración</h2>
+            <p class="prayer__subtitle" id="prayer-subtitle">
+              Queremos creer contigo. Comparte tu necesidad.
+            </p>
+
+            <form class="form" id="prayerForm" novalidate>
+              <div class="form__row">
+                <div class="form__group">
+                  <label class="form__label" for="prayer-name">Nombre</label>
+                  <input type="text" class="form__input" id="prayer-name" name="name"
+                    placeholder="Tu nombre" required>
+                </div>
+                <div class="form__group">
+                  <label class="form__label" for="prayer-email">Correo (opcional)</label>
+                  <input type="email" class="form__input" id="prayer-email" name="email"
+                    placeholder="tu@correo.com">
+                </div>
+              </div>
+              <div class="form__group">
+                <label class="form__label" for="prayer-request">Petición</label>
+                <textarea class="form__textarea" id="prayer-request" name="request"
+                  placeholder="Escribe tu petición de oración..." rows="5" required></textarea>
+              </div>
+              <button type="submit" class="btn btn--primary" id="prayer-btn">
+                Enviar Petición 🙏
+              </button>
+            </form>
+
+            <div class="form__success" id="prayer-success" role="status">
+              ✅ ¡Tu petición fue enviada! Nuestro equipo orará por ti.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════
+         MENSAJE DESTACADO
+    ══════════════════════════════ -->
+    <section class="featured-message section" id="mensaje-destacado">
+      <div class="container">
+        <div class="featured-message__inner">
+          <div class="reveal reveal--left">
+            <span class="section__tag">Escucha ahora</span>
+            <h2 class="section__title" id="featured-title">
+              Mensaje <span>Destacado</span>
+            </h2>
+            <p class="section__subtitle" id="featured-subtitle">
+              Escucha la Palabra que Dios tiene para ti hoy.
+            </p>
+            <div style="margin-top: 2rem;">
+              <a href="mensajes.html" class="btn btn--gold btn--lg">
+                📚 Ver Biblioteca Completa
+              </a>
+            </div>
+          </div>
+
+          <div class="featured-message__player reveal reveal--right" id="featuredMsgPlayer">
+            <!-- Episodio más reciente cargado por JS -->
+            <div class="feat-msg-loading">
+              <div class="msg-skeleton" style="height:160px;border-radius:1rem"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer (inyectado por JS) -->
+  <div id="footer-placeholder"></div>
+
+  <!-- Scripts -->
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
